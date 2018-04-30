@@ -6,7 +6,6 @@ TokenResponse token = client.GetAccessToken("clientId", "clientSecret", "accessC
 
 ## Guild Manager:
 ```
-// Guild Manager example:
 IDiscordGuildManager manager = new GuildManager();
 GuildMembers members = manager.GetMembers(token, "guildId", 1000);
 GuildRoles roles = manager.GetRoles(token, "guildId");
